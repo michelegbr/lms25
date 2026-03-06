@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduMaster - Learn & Grow (Green Vibe)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        montserrat: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        'brand-green': '#10b981', // Emerald primary for actions/links
+                        'brand-green-hover': '#059669', // Deeper green for hovers
+                        'brand-dark': '#0f172a', // Keep for deep contrast
+                        'hero-dark-green': '#1f291e', // Premium deep sage/forest background
+                        'accent-light-green': '#ecfdf5', // Light emerald for badges/icons
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-brand-green selection:text-white">
+
+    <nav class="w-full py-5 px-6 bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-slate-200/50">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-2 font-montserrat font-extrabold text-xl text-brand-dark tracking-tight">
+                <div class="w-8 h-8 bg-brand-green rounded-lg flex items-center justify-center text-white shadow">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 12l10 10 10-10L12 2z"/></svg>
+                </div>
+                EduMaster
+            </div>
+            
+            <div class="flex items-center gap-8">
+                <ul class="hidden md:flex gap-8 text-sm font-semibold text-slate-600">
+                    <li><a href="#" class="text-brand-green font-bold transition-colors">Home</a></li>
+                    <li><a href="course.html" class="hover:text-brand-green transition-colors">Courses</a></li>
+                    <li><a href="#" class="hover:text-brand-green transition-colors">About</a></li>
+                    <li><a href="#" class="hover:text-brand-green transition-colors">Contact</a></li>
+                </ul>
+                <a href="#" class="bg-brand-green hover:bg-brand-green-hover text-white px-5 py-2.5 rounded-lg text-sm font-semibold transition-all shadow-md active:scale-95">Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="max-w-6xl mx-auto px-4 mb-20 mt-6">
+        <div class="bg-hero-dark-green rounded-[2rem] md:rounded-[3rem] px-6 py-20 md:py-32 text-center text-white relative overflow-hidden shadow-2xl isolate group">
+            <h1 class="font-montserrat text-4xl md:text-6xl font-extrabold mb-6 leading-tight tracking-tight drop-shadow-md">
+                Unlock Your Potential<br class="hidden md:block"> with EduMaster
+            </h1>
+            <p class="max-w-2xl mx-auto text-base md:text-lg text-slate-200 mb-10 leading-relaxed font-light">
+                Embark on a journey of knowledge and skill development. Build real-world projects, master modern stacks, and elevate your career.
+            </p>
+            <a href="#courses" class="inline-block bg-brand-green hover:bg-emerald-400 text-white px-8 py-4 rounded-xl font-bold transition-all shadow-lg active:scale-95 hover:-translate-y-1">
+                Explore Courses
+            </a>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4">
+        <section class="mb-24">
+            <div class="text-center mb-12">
+                <h2 class="font-montserrat text-3xl md:text-4xl font-extrabold mb-4 text-brand-dark">Why Choose EduMaster?</h2>
+                <p class="text-slate-500 max-w-2xl mx-auto">Experience a seamless learning journey designed to help you master skills faster and more effectively.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+                <div class="bg-white border border-slate-100 rounded-2xl p-8 shadow-sm hover:shadow-xl hover:-translate-y-1 hover:border-brand-green/30 transition-all duration-300 group">
+                    <div class="w-12 h-12 bg-accent-light-green text-brand-green rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform shadow-inner">
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-lg text-brand-dark mb-3">Structured Material</h3>
+                    <p class="text-slate-500 leading-relaxed text-sm">Access a vast library of high-quality learning materials, including videos, articles, and interactive content.</p>
+                </div>
+                <div class="bg-white border border-slate-100 rounded-2xl p-8 shadow-sm hover:shadow-xl hover:-translate-y-1 hover:border-brand-green/30 transition-all duration-300 group">
+                    <div class="w-12 h-12 bg-lime-50 text-lime-600 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform shadow-inner">
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                    </div>
+                    <h3 class="font-bold text-lg text-brand-dark mb-3">Real-world Projects</h3>
+                    <p class="text-slate-500 leading-relaxed text-sm">Test your knowledge and reinforce your learning with engaging quizzes and practical coding assignments.</p>
+                </div>
+                <div class="bg-white border border-slate-100 rounded-2xl p-8 shadow-sm hover:shadow-xl hover:-translate-y-1 hover:border-brand-green/30 transition-all duration-300 group">
+                    <div class="w-12 h-12 bg-slate-100 text-slate-600 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform shadow-inner">
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"></circle><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-lg text-brand-dark mb-3">Verified Certificates</h3>
+                    <p class="text-slate-500 leading-relaxed text-sm">Earn certificates upon completion of courses, showcasing your achievements to future employers.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="courses" class="mb-24">
+            <div class="flex justify-between items-end mb-8">
+                <div>
+                    <h2 class="font-montserrat text-3xl md:text-4xl font-extrabold mb-2 text-brand-dark">Featured Courses</h2>
+                    <p class="text-slate-500">Level up your skills with our top-rated programs.</p>
+                </div>
+                <a href="#" class="hidden md:inline-block text-brand-green font-semibold hover:text-brand-green-hover transition-colors">View All &rarr;</a>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <a href="course.html" class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 group cursor-pointer flex flex-col">
+                    <div class="aspect-[4/3] relative overflow-hidden bg-slate-200">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Web Development" class="object-cover w-full h-full group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute top-4 left-4 bg-white/90 backdrop-blur text-xs font-bold px-3 py-1.5 rounded-full text-slate-800 shadow-sm border border-slate-100">
+                            BEGINNER
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h3 class="font-bold text-xl text-brand-dark mb-2 group-hover:text-brand-green transition-colors">Web Development Fundamentals</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed mb-4 flex-grow">Learn the basics of HTML, CSS, and JavaScript to build your very first interactive website.</p>
+                        <div class="flex items-center justify-between pt-4 border-t border-slate-100 mt-auto">
+                            <span class="font-bold text-brand-dark">Rp 199.000</span>
+                            <span class="text-xs font-medium text-slate-400">12 Hrs</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="#" class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 group cursor-pointer flex flex-col">
+                    <div class="aspect-[4/3] relative overflow-hidden bg-slate-200">
+                        <img src="https://images.unsplash.com/photo-1555099962-4199c345e5dd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="JavaScript" class="object-cover w-full h-full group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute top-4 left-4 bg-white/90 backdrop-blur text-xs font-bold px-3 py-1.5 rounded-full text-slate-800 shadow-sm border border-slate-100">
+                            INTERMEDIATE
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h3 class="font-bold text-xl text-brand-dark mb-2 group-hover:text-brand-green transition-colors">Advanced JavaScript & DOM</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed mb-4 flex-grow">Dive deep into JS concepts like Async/Await, closures, APIs, and modern ES6+ features.</p>
+                        <div class="flex items-center justify-between pt-4 border-t border-slate-100 mt-auto">
+                            <span class="font-bold text-brand-dark">Rp 299.000</span>
+                            <span class="text-xs font-medium text-slate-400">18 Hrs</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="#" class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 group cursor-pointer flex flex-col">
+                    <div class="aspect-[4/3] relative overflow-hidden bg-slate-200">
+                        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Responsive Design" class="object-cover w-full h-full group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute top-4 left-4 bg-white/90 backdrop-blur text-xs font-bold px-3 py-1.5 rounded-full text-slate-800 shadow-sm border border-slate-100">
+                            ALL LEVELS
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h3 class="font-bold text-xl text-brand-dark mb-2 group-hover:text-brand-green transition-colors">Responsive UI/UX Mastery</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed mb-4 flex-grow">Master the art of creating stunning layouts with CSS Grid, Flexbox, and Tailwind CSS.</p>
+                        <div class="flex items-center justify-between pt-4 border-t border-slate-100 mt-auto">
+                            <span class="font-bold text-brand-dark">Rp 249.000</span>
+                            <span class="text-xs font-medium text-slate-400">15 Hrs</span>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+            
+            <div class="text-center mt-10 md:hidden">
+                <a href="#" class="inline-block w-full bg-slate-100 hover:bg-slate-200 text-slate-800 px-6 py-3 rounded-xl text-sm font-semibold transition-colors active:scale-95">View All Courses</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-10 px-4 border-t border-slate-200 bg-white mt-10">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="flex justify-center gap-10 md:gap-32 mb-6">
+                <a href="#" class="text-sm font-medium text-slate-500 hover:text-brand-green transition-colors">Privacy Policy</a>
+                <a href="#" class="text-sm font-medium text-slate-500 hover:text-brand-green transition-colors">Terms of Service</a>
+                <a href="#" class="text-sm font-medium text-slate-500 hover:text-brand-green transition-colors">Contact Us</a>
+            </div>
+            
+            <p class="text-sm text-slate-400">
+                &copy; 2026 EduMaster. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
